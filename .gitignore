@@ -1,0 +1,23 @@
+# Cel: pomijaj lokalne sekrety, cache i artefakty; dostosuj wzorce do stacku.
+# Przykład: .env jest ignorowany, publiczny .env.example pozostaje wersjonowany.
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.log
+.DS_Store
+Thumbs.db
+# Python i JS (usuń, jeśli nie dotyczy)
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+# Artefakty — odkomentuj, jeśli nie są celowo wersjonowane.
+# build/
+# dist/
+# coverage/
+# .coverage
+# NIE ignoruj globalnie lockfile ani migracji. Ignorowanie nie usuwa wcześniej śledzonych plików.

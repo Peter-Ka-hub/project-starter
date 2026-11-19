@@ -1,0 +1,19 @@
+# Cel: automatyczne testy po push/PR. Przykład dla Python CLI w głównym katalogu repo.
+# Skopiuj jako .github/workflows/ci.yml, zweryfikuj wersje akcji i dostosuj kontrole.
+# Bez publikacji artefaktów, sekretów, deploymentu i uprawnień zapisu.
+name: CI
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test
+        run: python -m unittest discover -s tests -v
+      - name: Smoke test
+        run: python -m src.app "Zadanie"

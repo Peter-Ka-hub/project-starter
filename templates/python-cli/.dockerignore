@@ -1,0 +1,12 @@
+# Cel: ograniczenie kontekstu budowania. Przykład: .env nie trafia do kontekstu.
+.git
+.env
+.env.*
+**/.env
+**/.env.*
+.venv
+**/__pycache__
+**/*.pyc
+.pytest_cache
+*.log
+# Dockerfile kopiuje tylko src i tests; nie umieszczaj w nich sekretów.

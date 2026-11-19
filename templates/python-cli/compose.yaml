@@ -1,0 +1,8 @@
+# Cel: uprościć lokalny build i uruchomienie kontenera.
+# Przykład: docker compose run --rm app "Zadanie"
+# Ten przykład nie wymaga portów, sieci zewnętrznych ani wolumenów.
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile

@@ -1,0 +1,19 @@
+# Cel: podstawowa spójność edytorów. Przykład: UTF-8, LF i dwie spacje dla YAML.
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+
+[*.{yml,yaml}]
+indent_style = space
+indent_size = 2
+
+[*.py]
+indent_style = space
+indent_size = 4
+
+[Makefile]
+indent_style = tab
+# Dostosuj do konwencji języka. Nie usuwaj białych znaków w plikach, gdzie są znaczące.
